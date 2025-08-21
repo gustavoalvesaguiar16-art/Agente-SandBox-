@@ -1,0 +1,886 @@
+id_doc,versao,titulo,subtitulo,categoria,subcategoria,area_responsavel,nivel_confidencialidade,palavras_chave,tags,ods_goals,ods_targets,trla_relevante,resumo,conteudo_md,anexos_links,fontes_refs,responsavel_nome,responsavel_email,aprovador_nome,aprovador_email,publico_alvo,idioma,data_publicacao,data_revisao,validade,juridico_revisado,dpo_revisado
+PROC-SBX-000,v1.0,Visão Geral do Sandbox CAIXA,,processo,sandbox,Inovação,Interno,sandbox;visão geral;inovação;fases;descoberta;delivery;scale,trla:1-7;ods:9.4;ods:12.6,9;12,9.4;12.6,1-7,"Visão institucional do Sandbox da CAIXA: objetivos, público-alvo e como ideias se tornam valor. Documento de contexto para o recepcionista e explicações ao usuário sobre o fluxo geral.","Hero Section
+# SANDBOX CAIXA
+O ambiente que transforma ideias em valor
+
+Uma estratégia institucional para empoderar os empregados da CAIXA a inovar com responsabilidade, autonomia e impacto.
+
+Explorar o Sandbox
+IDEIAS
+VALOR
+Para que serve section
+## 🎯 PARA QUE SERVE O SANDBOX?
+O Sandbox CAIXA é um modelo estruturado de experimentação que permite testar ideias, produtos, serviços, processos e modelos de negócio em ambiente controlado, com governança, tolerância ao erro e foco em aprendizado. Ele é o ponto de convergência entre criatividade, estratégia e execução.
+
+### Experimentação Segura
+Teste suas ideias em um ambiente controlado, com limites de risco bem definidos.
+
+### Agilidade
+Ciclos rápidos de desenvolvimento com menos burocracia e mais resultados.
+
+### Foco no Cliente
+Toda experimentação é orientada pela experiência do usuário e pela geração de valor.
+
+Tabs Section
+## BENEFÍCIOS DO SANDBOX CAIXA
+🧑‍💼 Experimentador
+📊 Gestor
+🌟 Valor Estratégico
+### 🚀 Oportunidade de protagonismo
+Você pode propor, conduzir e validar sua própria ideia, com apoio da GEINA e da sua Unidade Gestora.
+
+### 🔓 Liberdade com responsabilidade
+O modelo permite testar hipóteses com autonomia, dentro de limites de risco bem definidos.
+
+### 🧠 Aprendizado real
+Mesmo que a hipótese não seja validada, o experimento gera conhecimento institucional e fortalece sua atuação como agente de inovação.
+
+### 🏆 Visibilidade e reconhecimento
+Projetos bem-sucedidos podem ser escalados e integrados ao portfólio da CAIXA, com impacto direto nos clientes e na estratégia da empresa.
+
+### 🛡️ Redução de riscos
+Testes em pequena escala evitam falhas em larga escala. O modelo permite validar soluções antes de investir pesado.
+
+### ⚡ Agilidade no ciclo de desenvolvimento
+Com rotinas simplificadas para MVPs e POCs, você entrega valor mais rápido e com menos burocracia.
+
+### 📝 Flexibilização normativa
+É possível solicitar flexibilizações de normas internas e externas para viabilizar a experimentação, com segurança jurídica e institucional.
+
+### 📈 Melhoria contínua
+O Sandbox permite revisar processos, testar novas abordagens e reposicionar produtos com base em dados reais e feedbacks de clientes.
+
+### 🔍 Foco no cliente
+Toda experimentação é orientada pela experiência do usuário e pela geração de valor.
+
+### 🚀 Cultura de inovação disciplinada
+O erro é aceito como parte do processo de aprendizado, desde que controlado e documentado.
+
+### 🔒 Governança robusta
+Cada experimento tem responsáveis claros, limites de perda definidos e acompanhamento estruturado.
+
+### 🔄 Integração com o ecossistema
+Possibilidade de parcerias com startups, hubs de inovação e outras esteiras internas.
+
+### 🧭 Alinhamento com a estratégia CAIXA 2030
+O Sandbox materializa o valor ""Temos Coragem para Inovar"".
+
+How it works section
+## 🧭 COMO FUNCIONA?
+Phase dots container
+Timeline line - properly positioned in the middle of the dots
+1
+2
+3
+### 🔍 FASE 1 – DISCOVERY
+Objetivo: Explorar, estruturar e testar hipóteses iniciais com foco em aprendizado e validação preliminar.
+
+#### 🛠️ Atividades
+- Pesquisa e diagnóstico do problema
+- Ideação e benchmarking
+- Estruturação do experimento (plano de ação, recursos, métricas)
+- Execução de protótipo ou prova de conceito (POC)
+- Coleta de feedback com clientes internos ou externos
+
+#### 📄 Entregáveis
+- Formulário de Proposta de Cadastramento (MO15185)
+- Relatório de Evolução do Experimento (MO15183)
+- Análise de impactos e riscos
+- Classificação do horizonte de inovação (H1, H2 ou H3)
+
+#### ⏱️ Duração média
+Até 90 dias
+
+### 🚧 FASE 2 – DELIVERY
+Objetivo: Construir e validar um MVP (Mínimo Produto Viável) com clientes reais, ampliando a escala do experimento.
+
+#### 🛠️ Atividades
+- Especificação da solução
+- Construção e lançamento do MVP ou POC
+- Estabelecimento de parcerias (se necessário)
+- Testes com clientes reais
+- Coleta e análise de resultados
+
+#### 📄 Entregáveis
+- MVP ou POC funcional
+- Relatório de resultados e aprendizados
+- Plano de continuidade ou encerramento
+
+#### ⏱️ Duração média
+Até 180 dias
+
+### 📈 FASE 3 – SCALE
+Objetivo: Escalar a solução validada para o portfólio da CAIXA, com integração plena e sustentação.
+
+#### 🛠️ Atividades
+- Encerramento formal do experimento
+- Definição da estratégia de Go-to-Market
+- Integração da solução aos sistemas e processos da CAIXA
+- Planejamento de sustentação e operação
+
+#### 📄 Entregáveis
+- Estratégia de lançamento (Go-to-Market)
+- Plano de sustentação e integração
+- Informe final ao Comitê de Clientes e Resultado
+
+#### ⏱️ Duração média
+Até 360 dias
+
+Who can use section
+## QUEM PODE USAR?
+### Intraempreendedores
+Qualquer empregado da CAIXA com uma ideia inovadora que queira testar e validar.
+
+### Unidades Gestoras
+Responsáveis por produtos, serviços ou processos que buscam inovação e melhoria contínua.
+
+### Gestores de Negócio
+Líderes com foco em inovação que buscam soluções para desafios estratégicos.
+
+### Pronto para transformar sua ideia em realidade?
+Comece seu experimento
+Modal
+### Gostaria de iniciar um Experimento
+Para maiores informações para iniciar o seu experimento no Sandbox CAIXA, preencha os dados abaixo:
+
+Nome completo
+E-mail
+Descreva sua ideia
+Cancelar
+Enviar
+Success Modal
+### Solicitação enviada!
+Sua proposta de experimento foi recebida com sucesso. Em breve, nossa equipe entrará em contato para os próximos passos.
+
+Fechar",,https://www.caixa.gov.br/sobre-a-caixa/apresentacao/Paginas/default.aspx,Equipe de Inovação,inovacao@exemplo,Diretoria de Inovação,dir.inovacao@exemplo,Agentes do Sandbox; avaliadores; gestores,pt-BR,2025-08-21,2025-08-21,,nao,nao
+PROC-SBX-001,v1.0,Modelos de Experimentação (Always On × Edital),,processo,sandbox,Inovação,Interno,modelos;always on;edital;comparativo;eligibilidade;fases,trla:1-5;ods:9.4,9,9.4,1-5,"Comparativo entre os modelos de experimentação ‘Always On’ e ‘Edital’: quando usar, requisitos e impactos em prazos e governança. Essencial para triagem e elegibilidade.","Header with animated frame
+# Modelos de Experimentação do Sandbox CAIXA
+Main Infographic
+## O que é o Sandbox CAIXA?
+O Sandbox CAIXA é um ambiente controlado para experimentação de soluções inovadoras, 
+                        que permite testar novas ideias com clientes reais antes de implementá-las em larga escala.
+
+Existem dois modelos principais de experimentação, ambos seguindo o mesmo fluxo 
+                        (Discovery, Delivery e Scale), mas com diferentes formas de iniciação e gestão.
+
+Discovery Icon
+Delivery Icon
+Scale Icon
+Connecting Lines
+Tabs Navigation
+Always On
+Edital de Experimentação
+Comparativo
+Always On Content
+### Sandbox CAIXA Always On
+Um modelo contínuo e descentralizado que permite que qualquer Unidade CAIXA ou empregado 
+                                proponha e execute experimentos a qualquer momento, sem necessidade de edital.
+
+#### Características principais:
+- Início livre: Pode ser iniciado a qualquer momento, por iniciativa própria.
+- Proponentes: Unidades CAIXA.
+- Priorização: A própria Unidade Gestora do Experimento define a prioridade.
+- Validação: Não há seleção ou validação prévia pela GEINA.
+- Comunicação: A GEINA é apenas cientificada sobre o início do experimento.
+
+### Etapas do Always On
+1
+#### Proposta
+Estruturação do experimento (formulário MO15185)
+
+2
+#### Execução
+Realização em ambiente controlado
+
+3
+#### Relatórios
+Relatórios de evolução (formulário MO15183)
+
+4
+#### Integração
+Integração da solução validada aos processos da CAIXA
+
+### Vantagens do Always On
+#### Agilidade
+Ideal para ideias que já têm maturidade ou urgência
+
+#### Autonomia
+A Unidade Gestora tem total controle sobre o experimento
+
+#### Flexibilidade
+Não depende de cronogramas de editais
+
+#### Inovação Contínua
+Permite testar ideias a qualquer momento
+
+Edital Content
+### Sandbox CAIXA por Edital de Experimentação
+Um modelo estruturado e competitivo, lançado por meio de editais da GEINA, 
+                                que seleciona propostas alinhadas a desafios estratégicos da CAIXA.
+
+#### Características principais:
+- Início programado: Depende da publicação de edital pela GEINA.
+- Proponentes: Intraempreendedores ou Unidades CAIXA que se inscrevem.
+- Priorização: A GEINA realiza a seleção e priorização das propostas.
+- Validação: As propostas passam por etapas formais de avaliação e pitch.
+- Acompanhamento: A GEINA coordena e acompanha todas as fases.
+
+### Etapas do Edital de Experimentação
+1
+#### Publicação
+Publicação do edital pela GEINA
+
+2
+#### Inscrição
+Submissão da proposta
+
+3
+#### Seleção
+Priorização pela GEINA
+
+4
+#### Estruturação
+Estruturação do experimento
+
+5
+#### Execução
+Validação com clientes
+
+6
+#### Integração
+Relatórios e integração da solução
+
+### Vantagens do Edital de Experimentação
+#### Alinhamento Estratégico
+Foco em temas prioritários definidos pela organização
+
+#### Suporte Estruturado
+Acompanhamento direto da GEINA em todas as fases
+
+#### Processo Estruturado
+Etapas formais de avaliação garantem qualidade
+
+#### Visibilidade
+Maior visibilidade para as propostas selecionadas
+
+Comparative Content
+### Comparativo entre os Modelos
+| Aspecto | Always On | Edital de Experimentação |
+| --- | --- | --- |
+| Início | A qualquer momento | Após publicação de edital |
+| Proponentes | Unidades CAIXA | Intraempreendedores ou Unidades CAIXA |
+| Priorização | Pela Unidade Gestora | Pela GEINA |
+| Validação prévia | Não há | Sim, com pitch e critérios definidos |
+| Papel da GEINA | Coordenação geral | Coordenação ativa e seleção |
+| Foco | Agilidade e autonomia | Alinhamento com desafios estratégicos |
+
+### Qual modelo escolher?
+#### Escolha o Always On quando:
+- Sua ideia precisa ser testada com urgência
+- Você prefere maior autonomia na condução
+- Sua unidade já tem recursos para executar
+- Não quer esperar pelo próximo edital
+
+#### Escolha o Edital quando:
+- Sua ideia se alinha a desafios estratégicos
+- Você deseja maior suporte da GEINA
+- Busca maior visibilidade para sua proposta
+- Prefere um processo mais estruturado
+
+Common Flow Section
+## Fluxo Comum de Experimentação
+Independentemente do modelo escolhido, todos os experimentos seguem o mesmo fluxo 
+                        de experimentação, dividido em três fases principais:
+
+Fixed SVG with proper width to prevent cutting off
+Discovery
+Discovery
+Descoberta
+Arrow
+Delivery
+Delivery
+Entrega
+Arrow
+Scale
+Scale
+Escala
+### Discovery
+- Identificação do problema
+- Definição da hipótese
+- Pesquisa com usuários
+- Ideação da solução
+
+### Delivery
+- Desenvolvimento do MVP
+- Testes com usuários
+- Iterações e melhorias
+- Validação da solução
+
+### Scale
+- Análise de resultados
+- Planejamento de escala
+- Integração aos processos
+- Implementação em larga escala
+
+Decision Helper - Now Collapsible
+## Qual modelo é ideal para você?
+Responda às perguntas abaixo para descobrir qual modelo de experimentação 
+                        pode ser mais adequado para sua necessidade:
+
+1. Sua ideia precisa ser testada com urgência?
+Sim
+Não
+2. Você prefere maior autonomia na condução do experimento?
+Sim
+Não
+3. Sua ideia se alinha a desafios estratégicos da CAIXA?
+Sim
+Não
+4. Você deseja maior suporte da GEINA durante o processo?
+Sim
+Não
+Ver Recomendação
+### Recomendação: Sandbox CAIXA Always On
+Baseado nas suas respostas, o modelo Always On parece ser mais adequado para sua necessidade.
+                            Você valoriza agilidade e autonomia, e provavelmente tem uma ideia que precisa ser testada rapidamente.
+
+Próximos passos: Preencha o formulário MO15185 e inicie seu experimento a qualquer momento!
+
+### Recomendação: Sandbox CAIXA por Edital
+Baseado nas suas respostas, o modelo por Edital de Experimentação parece ser mais adequado.
+                            Você valoriza suporte estruturado e alinhamento estratégico para sua ideia.
+
+Próximos passos: Fique atento à publicação do próximo edital pela GEINA e prepare sua proposta!
+
+### Ambos os modelos podem funcionar
+Baseado nas suas respostas, tanto o modelo Always On quanto o modelo por Edital 
+                            poderiam atender às suas necessidades.
+
+Considere fatores como urgência, disponibilidade de recursos e alinhamento estratégico 
+                            para tomar sua decisão. Você também pode consultar a GEINA para orientações adicionais.
+
+Footer
+© 2025 CAIXA - Gerência Nacional de Inovação",,https://www.caixa.gov.br/sobre-a-caixa/apresentacao/Paginas/default.aspx,Equipe de Inovação,inovacao@exemplo,Diretoria de Inovação,dir.inovacao@exemplo,Agentes do Sandbox; avaliadores; gestores,pt-BR,2025-08-21,2025-08-21,,nao,nao
+SCO-RUB-001,v1.0,Critérios e Pesos de Avaliação (Rubrica),,scoring,rubrica,Inovação,Interno,critérios;pesos;score;aprovação;fase 3;rubrica,trla:3-7;ods:9.4,9,9.4,3-7,Rubrica de avaliação com critérios e pesos por etapa; base para cálculo de score 0–100 e decisão de avanço para Fase 3.,"# Critérios de Avaliação do Sandbox CAIXA
+Conheça os critérios utilizados para avaliar os experimentos em cada etapa do processo de inovação, conforme o normativo OR219.
+
+🎯
+Etapa 1: Priorização
+📋
+Etapa 2: Estruturação
+🚀
+Etapa 3: Validação do Protótipo
+Etapa 1
+## Etapa 1: Priorização de Experimentos
+Objetivo: Selecionar as ideias com maior alinhamento estratégico e viabilidade de execução.
+
+Critério 1
+5
+### Avaliação de impacto da ideia
+Analisa o alinhamento com os objetivos estratégicos da CAIXA, o potencial de transformação do negócio e a relevância da dor ou oportunidade abordada.
+
+Peso
+5/5
+Critério 2
+5
+### Viabilidade
+Considera a disponibilidade de tecnologia, infraestrutura e recursos técnicos necessários para a execução do experimento.
+
+Peso
+5/5
+Etapa 2
+## Etapa 2: Validação da Estruturação do Experimento
+Objetivo: Confirmar que a proposta está madura, viável e bem estruturada para execução.
+
+Critério 1
+5
+### Viabilidade financeira
+Avalia se os custos estão dimensionados, se há orçamento disponível e se a proposta apresenta bom custo-benefício.
+
+Peso
+5/5
+Critério 2
+5
+### Contribuição para a satisfação do cliente
+Mede o impacto positivo na jornada do cliente, com foco em usabilidade, personalização e resolução de dores reais.
+
+Peso
+5/5
+Critério 3
+4
+### Viabilidade de mensuração dos resultados
+Verifica se há KPIs claros, mecanismos de coleta de dados e plano de monitoramento estruturado.
+
+Peso
+4/5
+Critério 4
+3
+### Classificação do Horizonte de Inovação
+Identifica se a proposta é incremental (H1), adjacente (H2) ou disruptiva (H3), priorizando H2 e H3.
+
+Peso
+3/5
+Critério 5
+3
+### Sombreamento – ausência de ações paralelas
+Garante que não existam iniciativas similares em andamento, evitando sobreposição de esforços.
+
+Peso
+3/5
+Critério 6
+2
+### Disponibilidade de equipes com capacidade técnica
+Considera a qualificação e a dedicação da equipe responsável pela execução do experimento.
+
+Peso
+2/5
+Critério 7
+1
+### Geração de conhecimentos relevantes para a CAIXA
+Avalia o potencial de aprendizado institucional, mesmo que as hipóteses não sejam validadas.
+
+Peso
+1/5
+Etapa 3
+## Etapa 3: Validação do Protótipo (Pitch)
+Objetivo: Avaliar a solução construída e decidir sobre o avanço para a fase de Delivery.
+
+Critério 1
+5
+### Resolução da dor
+Verifica se o protótipo resolve de forma clara e eficaz o problema identificado.
+
+Peso
+5/5
+Critério 2
+5
+### Valor percebido pelo cliente
+Mede o interesse, utilidade e engajamento do público-alvo com a solução.
+
+Peso
+5/5
+Critério 3
+4
+### Viabilidade técnica
+Avalia se a solução é tecnicamente viável com os recursos e diretrizes da CAIXA.
+
+Peso
+4/5
+Critério 4
+4
+### Experiência do usuário
+Considera a usabilidade, clareza e fluidez da interação com o protótipo.
+
+Peso
+4/5
+Critério 5
+4
+### Capacidade de aprendizado
+Mede o quanto o protótipo gera insights relevantes para evolução da solução.
+
+Peso
+4/5
+Critério 6
+3
+### Maturidade da solução
+Verifica o nível de fidelidade e robustez do protótipo em relação ao MVP.
+
+Peso
+3/5
+Critério 7
+3
+### Conformidade e segurança
+Avalia o atendimento às diretrizes de segurança da informação e compliance.
+
+Peso
+3/5
+Critério 8
+2
+### Potencial de escalabilidade
+Analisa a possibilidade de expansão da solução para outros públicos ou canais.
+
+Peso
+2/5
+Critério 9
+2
+### Alinhamento estratégico com a CAIXA
+Verifica a aderência da solução às diretrizes e metas institucionais.
+
+Peso
+2/5
+Critério 10
+2
+### Custo e simplicidade de execução
+Considera o esforço necessário para desenvolver e testar o protótipo com agilidade e baixo custo.
+
+Peso
+2/5
+## Legenda de Pesos
+Peso 5 - Crítico
+Peso 4 - Muito importante
+Peso 3 - Importante
+Peso 2 - Relevante
+Peso 1 - Considerável
+Baseado no normativo OR219 - Item 4.4 - Critérios de Avaliação de Experimentos",,https://www.caixa.gov.br/sobre-a-caixa/apresentacao/Paginas/default.aspx,Equipe de Inovação,inovacao@exemplo,Diretoria de Inovação,dir.inovacao@exemplo,Agentes do Sandbox; avaliadores; gestores,pt-BR,2025-08-21,2025-08-21,,nao,nao
+FAQ-REC-001,v1.0,Perguntas Frequentes do Sandbox,,faq,triagem,Inovação,Interno,faq;perguntas frequentes;atendimento;triagem;fluxo,trla:1-5;ods:9.4,9,9.4,1-5,"FAQ com dúvidas recorrentes sobre o Sandbox, fluxos, prazos e canais. Suporte ao atendimento inicial do recepcionista.","New full-width animated gradient header
+# Sandbox CAIXA
+Perguntas Frequentes
+
+Todas
+Sobre o Sandbox
+Participação
+Recursos
+Gestão
+Técnico
+FAQ Item 1
+### O que é o Sandbox CAIXA?
+O Sandbox CAIXA é um ambiente seguro, controlado e isolado, criado para permitir a experimentação de ideias inovadoras — como novos produtos, serviços, processos e modelos de negócio — com agilidade, flexibilidade e mitigação de riscos.
+
+Esse ambiente não se limita a uma infraestrutura tecnológica ou de TI. Ele é construído por um conjunto estruturado de governança, que incluem diretrizes normativas, regras de segurança, limites de perdas, mecanismos de controle, critérios de avaliação e acompanhamento contínuo. É essa governança que garante a segurança e o controle necessários para que as experimentações ocorram de forma disciplinada, responsável e alinhada aos objetivos estratégicos da CAIXA.
+
+O Sandbox está inserido no Funil de Inovação da CAIXA e pode ser acessado por meio de editais ou de forma contínua (modelo Always On), permitindo que tanto unidades da CAIXA quanto intraempreendedores proponham e conduzam experimentos com foco na geração de valor para os clientes, para a empresa e para a sociedade.
+
+FAQ Item 2
+### O que NÃO é o Sandbox CAIXA?
+O Sandbox CAIXA não é uma área de desenvolvimento ou execução de soluções. Ele não substitui as responsabilidades das unidades proponentes quanto à concepção, condução e entrega dos experimentos. Trata-se de um ambiente de governança e suporte institucional, que oferece as condições normativas, tecnológicas e metodológicas necessárias para que as unidades e intraempreendedores possam testar hipóteses com segurança, agilidade e controle de riscos.
+
+A responsabilidade pela execução do experimento, incluindo sua estruturação, condução, coleta de dados, análise de resultados e documentação, é integralmente da Unidade CAIXA Gestora do Experimento ou do intraempreendedor. A GEINA atua como coordenadora e facilitadora do processo, zelando pela aderência às diretrizes estratégicas, mas não executa ou operacionaliza os testes.
+
+FAQ Item 3
+### Onde posso me capacitar para experimentar no Sandbox CAIXA?
+- Consulte o Manual Normativo MN OR219.
+- Faça o curso introdutório no Programa Starter Sandbox CAIXA disponível no portal Inovacao.Caixa.
+- A GEINA também oferece apoio com orientações e materiais complementares, que podem ser solicitados através da Caixa Postal sandbox@caixa.gov.br .
+
+FAQ Item 4
+### Quais são os objetivos do Sandbox CAIXA?
+- Proporcionar uma governança que proporcione um ambiente seguro e controlado para testar ideias.
+- Flexibilização de normas internas e externas (com autorização dos gestores ou do órgão regulador).
+- Processo simplificado para desenvolvimento de MVPs.
+- Capacitação em metodologias ágeis e inovação.
+- Mitigação de riscos e perdas.
+- Aceleração do ciclo de desenvolvimento de soluções, através de um Fluxo de Experimentação.
+- Validação com clientes reais antes da escala.
+- Mudar a cultura para que a experimentação seja plenamente aceita e difundida.
+
+FAQ Item 5
+### Quem pode participar do Sandbox CAIXA?
+Qualquer empregado da CAIXA (intraempreendedor) ou Unidade CAIXA. Existem dois fluxos de participação:
+
+- Sandbox CAIXA Always On (propostas de experimento contínuas, sem necessidade de edital)
+- Editais de Experimentação (temáticos e com regras específicas).
+
+FAQ Item 6
+### O Sandbox CAIXA fornece recursos para os experimentos?
+Não. O Sandbox oferece:
+
+- Governança e estrutura para experimentação.
+- Ambiente tecnológico segregado, por solicitação conforme MN OR219.
+- Flexibilização normativa (quando autorizada).
+- Provisão normativa com salvaguardas para perdas dentro do processo de experimentação.
+
+Os recursos humanos, financeiros e tecnológicos são de responsabilidade da Unidade CAIXA Gestora do Experimento.
+
+FAQ Item 7
+### Quais são os tipos de fluxo para experimentação?
+- Sandbox CAIXA Always On: propostas contínuas, sem necessidade de edital.
+- Editais de Experimentação: chamadas temáticas com regras específicas.
+
+FAQ Item 8
+### Como é feita a gestão dos experimentos?
+- Cada experimento é gerido por uma Unidade CAIXA responsável pelo experimento.
+- A GEINA atua como coordenadora e facilitadora.
+- A gestão inclui execução, supervisão, coleta de dados, relatórios e encerramento.
+
+FAQ Item 9
+### Quais as responsabilidades dos experimentadores?
+- Propor ideias e hipóteses inovadoras.
+- Avaliar riscos e impactos.
+- Conduzir os testes em ambiente controlado.
+- Coletar dados e evidências.
+- Elaborar relatórios e compartilhar aprendizados.
+- Garantir conformidade com normas e segurança.
+- Solicitar os recursos necessários à Unidade Gestora.
+
+FAQ Item 10
+### Quais as responsabilidades da Unidade CAIXA Gestora do Experimento?
+- Validar e priorizar os experimentos.
+- Supervisionar a execução e os testes.
+- Garantir a conformidade normativa e mitigação de riscos.
+- Fornecer recursos e infraestrutura.
+- Integrar a solução ao portfólio institucional, se validada.
+
+FAQ Item 11
+### Quais são as fases do Sandbox CAIXA?
+- Discovery: ideação, pesquisa e prototipação.
+- Delivery: construção e validação de MVP ou POC com clientes reais.
+- Scale: escala e integração da solução ao portfólio da CAIXA.
+
+FAQ Item 12
+### Quais são as premissas para experimentação?
+- Geração de valor ao cliente.
+- Resolução de problemas reais ou aproveitamento de oportunidades.
+- Potencial de mercado comprovado.
+- Classificação em inovação incremental (H1), radical (H2) ou disruptiva (H3).
+- Hipóteses testáveis e aprendizado documentado.
+
+FAQ Item 13
+### Como funciona o tratamento e compartilhamento de dados?
+- Deve seguir a LGPD e normas internas como CR439, CR541 e OR188.
+- Consentimento formal do cliente, quando necessário.
+- Contratos com cláusulas específicas para compartilhamento com terceiros.
+
+FAQ Item 14
+### Como solicitar flexibilização de normas?
+- Internas: via formulário MO15184, com autorização da unidade gestora.
+- Externas: solicitação formal aos órgãos reguladores (BACEN, CVM, SUSEP), com apoio da GEINA e da área jurídica.
+- Toda flexibilização de norma deve ser precedida de autorização do gestor da norma ou órgão regulador.
+
+FAQ Item 15
+### Quais são os limites de perda aceitáveis?
+| Fase | Limite de Perda |
+| --- | --- |
+| Discovery | R$ 380.000 |
+| Delivery | R$ 1.500.000 |
+| Scale | Definido pelo gestor |
+
+FAQ Item 16
+### O que é considerado na arquitetura de TI para experimentos?
+- Ambientes segregados, quando necessário.
+- Avaliação de criticidade, sensibilidade dos dados e interoperabilidade.
+- Aderência às arquiteturas de referência da Unidade de Arquitetura TI, exceções devendo ser previamente autorizadas pela Unidade de Arquitetura de TI.
+
+FAQ Item 17
+### Posso usar ambiente de nuvem nos experimentos?
+Sim, desde que:
+
+- Haja avaliação técnica da arquitetura.
+- Seja feita estimativa de custos.
+- A GESTI aprove a alocação de créditos.
+- Sejam seguidas as diretrizes dos normativos TE227, TE248 e TE102.
+
+FAQ Item 18
+### Como funciona a governança de dados?
+- Segue os normativos OR188, OR016, CR541 e CR439.
+- Uso preferencial da Plataforma de Dados CAIXA (PDC).
+- Garantia de segurança, rastreabilidade e descarte adequado.
+
+FAQ Item 19
+### Quais cuidados devo ter com segurança da informação?
+- Avaliar riscos cibernéticos.
+- Garantir confidencialidade, integridade e disponibilidade.
+- Seguir os normativos PO007, CR454 e TE197.
+
+FAQ Item 20
+### O que acontece após a validação das hipóteses do experimento?
+A validação do experimento representa que as hipóteses que foram objeto de teste foram validadas. Com isso, se encerra a fase de testes e consolidação dos aprendizados. Não implica em entrada automática em produção, sendo necessário seguir os ritos da fase de Scale, nem exige os ritos tradicionais de desenvolvimento da CAIXA.
+
+FAQ Item 21
+### Como registrar perdas operacionais decorrentes da experimentação?
+- Utilizar o sistema SITOP.
+- Categorizar corretamente a perda.
+- Seguir os procedimentos do CR266.
+
+FAQ Item 22
+### E se meu experimento usar Inteligência Artificial?
+- Seguir o OR220.
+- Justificar o uso de IA (tradicional, generativa, ML, DL).
+- Garantir governança, rastreabilidade e mitigação de viés.
+
+FAQ Item 23
+### O que é necessário para levar um MVP (Mínimo Produto Viável) validado para produção?
+- Cumprir os processos formais de desenvolvimento, testes, homologação e segurança.
+- Atualizar o Caso de Desenvolvimento conforme TE177.
+- Definir requisitos de sustentação e integração com apoio das áreas técnicas.
+- Submeter à avaliação do Comitê de Clientes e Resultado, conforme fase de Scale.
+
+FAQ Item 24
+### Onde posso obter mais informações?
+- Manual Normativo OR219
+- Programa Starter Sandbox CAIXA, disponível no Portal Inovacao.caixa.
+- Entre em contato com a equipe através do e-mail sandbox@caixa.gov.br
+
+### Nenhum resultado encontrado
+Tente usar termos diferentes ou mais gerais na sua busca.
+
+Para mais informações, entre em contato com sandbox@caixa.gov.br",,https://www.caixa.gov.br/sobre-a-caixa/apresentacao/Paginas/default.aspx,Equipe de Inovação,inovacao@exemplo,Diretoria de Inovação,dir.inovacao@exemplo,Agentes do Sandbox; avaliadores; gestores,pt-BR,2025-08-21,2025-08-21,,nao,nao
+PROC-SBX-002,v1.0,Linha do Tempo: Discovery → Delivery → Scale,,processo,sandbox,Inovação,Interno,linha do tempo;fases;discovery;delivery;scale;marcos,trla:1-9;ods:9.4,9,9.4,1-9,"Cronologia das fases e marcos do Sandbox (Discovery, Delivery e Scale). Útil para situar estágio e próximos passos do proponente.","# Linha do Tempo do Experimento
+## Sandbox CAIXA
+Acompanhamento de ponta a ponta do processo de experimentação, desde a ideação até a integração da solução ao portfólio institucional.
+
+Modern gradient timeline with animation
+Dynamic colored timeline with flowing glow effect
+Continuous line that extends to the bottom of the page
+Additional connectors to fix any gaps
+Flowing emojis
+💡
+Ideia
+🧩
+Solução
+🔍
+Pesquisa
+📱
+Produto
+🛠️
+Ferramenta
+📊
+Dados
+Fase 1
+### 🔬 Fase 1
+#### Discovery
+Duração: até 90 dias
+
+Estruturar e validar hipóteses iniciais com base em pesquisa, diagnóstico e prototipação.
+
+##### Principais Marcos:
+Submissão do Formulário de Proposta de Cadastramento (MO15185)
+Cadastramento na Esteira de Experimentação
+Estruturação do experimento (plano de ação, hipóteses, métricas)
+Análise de impacto e riscos
+Execução do experimento em ambiente controlado
+Apresentação do Pitch com protótipo ou POC
+Envio de Relatórios de Evolução (MO15183)
+##### Entregáveis esperados:
+Protótipo ou POC validado
+Hipóteses testadas
+Lições aprendidas documentadas
+Valor entregue: Protótipo
+🔍
+Protótipo
+Fase 2
+### 🧪 Fase 2
+#### Delivery
+Duração: até 180 dias
+
+Construir e validar MVP com clientes reais, com apoio da GEINA.
+
+##### Principais Marcos:
+Especificação da iniciativa com base no protótipo
+Lançamento do MVP ou POC junto ao público-alvo
+Estabelecimento de parcerias (se necessário)
+Coleta de dados e feedbacks dos clientes
+Monitoramento de indicadores (NPS, CSAT, etc.)
+Envio contínuo de Relatórios de Evolução (MO15183)
+##### Entregáveis esperados:
+MVP funcional testado com clientes
+Resultados e aprendizados consolidados
+Evidência de valor e viabilidade
+Valor entregue: MVP
+🚀
+MVP
+Fase 3
+### 📈 Fase 3
+#### Scale
+Duração: até 360 dias
+
+Escalar a solução, integrando-a ao portfólio da CAIXA com sustentação e governança.
+
+##### Principais Marcos:
+Elaboração da Estratégia de Go-to-Market (item 4.6.1)
+Apresentação de Informe ao Comitê responsável (OR134)
+Definição do plano de sustentação e integração
+Estudo de viabilidade econômica e definição de limite de perda
+Registro de perdas no SITOP (se aplicável)
+Transição para ambiente de produção
+##### Entregáveis esperados:
+Solução integrada ao portfólio institucional
+Sustentação definida
+Indicadores de desempenho acompanhados
+Valor entregue: Solução Escalável
+🌐
+Solução
+Escalável
+Observações
+### Observações Gerais
+- ⏱️ Os prazos são estimados e podem variar conforme a maturidade da solução.
+- 🧩 A Unidade Gestora do Experimento pode iniciar diretamente pela fase de Delivery, se houver justificativa técnica.
+
+Footer spacer to ensure the line extends beyond visible content",,https://www.caixa.gov.br/sobre-a-caixa/apresentacao/Paginas/default.aspx,Equipe de Inovação,inovacao@exemplo,Diretoria de Inovação,dir.inovacao@exemplo,Agentes do Sandbox; avaliadores; gestores,pt-BR,2025-08-21,2025-08-21,,nao,nao
+GOV-AUD-001,v1.0,Papéis e Responsabilidades no Sandbox,,governanca,auditoria,Inovação,Interno,papéis;responsabilidades;governança;auditoria;unidade gestora,trla:2-9;ods:16.6;ods:9.4,16;9,16.6;9.4,2-9,"Definição dos papéis (proponente, unidade gestora, inovação, TI, integridade etc.) e suas responsabilidades por fase.","Header with animated gradient
+# Papéis e Responsabilidades no Sandbox CAIXA
+Visualização interativa dos atores envolvidos no modelo de experimentação
+
+Finalidade
+## Finalidade
+Visualizar de forma clara e objetiva os atores envolvidos no modelo de experimentação Sandbox CAIXA e suas principais atribuições ao longo das fases Discovery , Delivery e Scale .
+
+Roles Section
+## Atores Principais
+Clique nos cards para ver as responsabilidades detalhadas de cada ator
+
+Role 1
+### Experimentador
+(Intraempreendedor – qualquer empregado CAIXA)
+
+Ver responsabilidades
+- Propor ideias e conduzir testes de inovação
+- Identificar áreas impactadas e riscos
+- Solicitar autorizações e flexibilizações normativas
+- Executar testes em ambiente controlado
+- Coletar dados e elaborar relatórios de evolução
+- Garantir conformidade com normas e segurança da informação
+- Solicitar recursos à Unidade Gestora do Experimento
+
+Role 2
+### Unidade Gestora do Experimento
+Ver responsabilidades
+- Validar e priorizar propostas de experimentação
+- Avaliar riscos e impactos com áreas envolvidas
+- Supervisionar execução e coleta de dados
+- Garantir completude e precisão dos relatórios
+- Assegurar conformidade normativa
+- Prover recursos humanos, tecnológicos e financeiros
+- Atuar como ponto focal para integração ao portfólio institucional
+- Acompanhar os KPIs do experimento
+- Responsável pelo orçamento e pela articulação com áreas técnicas (TI, jurídico, etc.)
+- Caso atue também como experimentadora, deve cumprir ambos os papéis
+
+Role 3
+### Gestor do Negócio
+(Unidade CAIXA Gestora)
+
+Ver responsabilidades
+- Responsável pelo negócio/processo experimentado
+- Responsável pela sustentação da solução após o Sandbox
+- Garante aderência às normas e processos da CAIXA
+
+Role 4
+### Gestor Impactado
+Ver responsabilidades
+- Avaliar impactos do experimento sobre normas, processos e sistemas sob sua gestão
+- Autorizar ou negar flexibilizações normativas sob sua responsabilidade
+- Manifestar-se formalmente sobre riscos e viabilidade
+- Garantir alinhamento com diretrizes e mandatos da área
+
+Role 5
+### GEINA
+(GN Inovação)
+
+Ver responsabilidades
+- Coordenar o modelo Sandbox CAIXA
+- Promover cultura de inovação e apoiar capacitação
+- Avaliar estruturação de experimentos (exceto no fluxo Always On)
+- Acompanhar relatórios com foco em governança e aprendizado
+- Monitorar perdas e garantir rastreabilidade documental
+- Coordenar editais de experimentação e apoiar integração institucional
+
+Role 6
+### Fórum Deliberativo de Inovação
+Ver responsabilidades
+- Deliberar sobre os desafios estratégicos a serem incluídos nos editais
+- Composto por representantes de áreas como GEINA, tecnologia, clientes e negócios
+- Atua pontualmente, com papel estratégico e não operacional
+
+Phases Section
+## Fases do Fluxo de Experimentação
+| Fase | Executor(es) | Coordenador | Priorizador (se aplicável) |
+| --- | --- | --- | --- |
+| Discovery | Experimentador ou Unidade Gestora | GEINA | GEINA ou conforme edital |
+| Delivery | Experimentador ou Unidade Gestora | GEINA | GEINA ou conforme edital |
+| Scale | Unidade Gestora do Experimento | GEINA | Comitê responsável (OR134) |
+
+Action Buttons moved to bottom
+Ver todas as responsabilidades
+Baixar como PNG
+Footer - Updated text
+Baseado no normativo OR219",,https://www.caixa.gov.br/sobre-a-caixa/apresentacao/Paginas/default.aspx,Equipe de Inovação,inovacao@exemplo,Diretoria de Inovação,dir.inovacao@exemplo,Agentes do Sandbox; avaliadores; gestores,pt-BR,2025-08-21,2025-08-21,,nao,nao
